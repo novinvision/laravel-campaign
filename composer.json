@@ -1,0 +1,21 @@
+{
+    "name": "novinvision/laravel-campaign",
+    "description": "A laravel package for marketing campaign",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "NovinVision\\LaravelCampaign\\": "src/"
+        }
+    },
+    "require": {
+        "laravel/framework": "^10|^11|^12"
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "NovinVision\\LaravelCampaign\\LaravelCampaignServiceProvider"
+            ]
+        }
+    }
+}
